@@ -1,0 +1,33 @@
+# Core dependencies for LlamaIndex Anthropic integration
+numpy>=1.21.0
+pydantic>=2.0.0
+requests>=2.25.0
+Pillow>=8.0.0
+
+# Optional dependencies for full functionality
+# Note: These are only needed if use_mock=False
+
+# LlamaIndex core and integrations (optional)
+# llama-index>=0.9.0
+# llama-index-llms-anthropic>=0.1.0
+# llama-index-embeddings-huggingface>=0.1.0
+# llama-index-multi-modal-llms-anthropic>=0.1.0
+
+# HuggingFace for embeddings (optional)
+# transformers>=4.20.0
+# torch>=1.12.0
+# sentence-transformers>=2.2.0
+
+# Development and testing dependencies (optional)
+# pytest>=7.0.0
+# pytest-asyncio>=0.21.0
+# pytest-cov>=4.0.0
+
+# Documentation dependencies (optional)
+# sphinx>=5.0.0
+# sphinx-rtd-theme>=1.0.0
+
+# Example and demo dependencies (optional)
+# matplotlib>=3.5.0
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0

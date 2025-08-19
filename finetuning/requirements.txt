@@ -1,0 +1,42 @@
+# AWS Bedrock Finetuning Pipeline - Requirements
+# =============================================
+
+# Core dependencies
+pandas>=1.5.0                # Data manipulation and analysis
+numpy>=1.21.0                # Numerical computing
+
+# AWS SDK
+boto3>=1.26.0                # AWS SDK for Python
+botocore>=1.29.0             # Low-level interface to AWS
+
+# Data format support
+pyarrow>=10.0.0              # Parquet file support (optional)
+jsonlines>=3.0.0             # JSONL file handling (optional)
+
+# Development and testing
+pytest>=7.0.0                # Testing framework
+pytest-cov>=4.0.0            # Coverage reporting
+black>=22.0.0                # Code formatting
+flake8>=5.0.0                # Linting
+mypy>=1.0.0                  # Type checking
+
+# Optional: Enhanced features
+matplotlib>=3.5.0            # Plotting (for cost visualization)
+seaborn>=0.11.0              # Statistical plotting
+jupyter>=1.0.0               # Jupyter notebook support
+ipykernel>=6.0.0             # Jupyter kernel
+
+# Documentation
+sphinx>=5.0.0                # Documentation generation
+sphinx-rtd-theme>=1.0.0      # Read The Docs theme
+
+# Note: Install only what you need
+# Minimum installation:
+#   pip install pandas numpy boto3
+#
+# Full installation:
+#   pip install -r requirements.txt
+#
+# For development:
+#   pip install -r requirements.txt
+#   pip install -e .  # If you create a setup.py

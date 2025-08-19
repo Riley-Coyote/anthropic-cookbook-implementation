@@ -1,0 +1,49 @@
+# Advanced Moderation Filter System - Requirements
+# Production-ready content moderation with multiple detection strategies
+
+# Core Dependencies
+anthropic>=0.8.0              # Anthropic Claude API client
+pyyaml>=6.0                   # YAML parsing for policy files
+
+# Optional Dependencies (recommended for production)
+# Testing
+pytest>=7.0.0                 # Testing framework
+pytest-asyncio>=0.21.0        # Async testing support
+
+# Image Processing (for advanced image moderation)
+Pillow>=9.0.0                 # Image processing library
+
+# Performance Monitoring
+psutil>=5.9.0                 # System and process monitoring
+
+# Caching (for production deployments)
+redis>=4.5.0                  # Redis client for distributed caching
+
+# Database Integration (optional)
+sqlalchemy>=2.0.0             # ORM for database integration
+aiosqlite>=0.19.0             # Async SQLite support
+
+# Web Framework Integration (optional)
+fastapi>=0.100.0              # FastAPI integration
+uvicorn>=0.22.0               # ASGI server
+
+# Development Tools
+black>=23.0.0                 # Code formatting
+flake8>=6.0.0                 # Code linting
+mypy>=1.0.0                   # Static type checking
+
+# Logging and Monitoring (production)
+structlog>=23.0.0             # Structured logging
+prometheus-client>=0.16.0     # Metrics collection
+
+# Security (production)
+cryptography>=41.0.0          # Cryptographic operations
+python-dotenv>=1.0.0          # Environment variable management
+
+# Documentation
+sphinx>=7.0.0                 # Documentation generation
+sphinx-rtd-theme>=1.3.0       # Documentation theme
+
+# Jupyter Integration (optional)
+jupyter>=1.0.0                # Jupyter notebook support
+ipywidgets>=8.0.0             # Interactive widgets

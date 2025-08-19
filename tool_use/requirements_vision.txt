@@ -1,0 +1,30 @@
+# Requirements for Vision with Tools Integration
+
+# Core dependencies
+pytest>=7.0.0
+
+# Optional dependencies for enhanced functionality
+# Uncomment the following lines if you want full image processing capabilities:
+
+# For image processing and preprocessing
+# Pillow>=9.0.0
+
+# For advanced numerical operations
+# numpy>=1.21.0
+
+# For computer vision operations (if implementing real OCR/object detection)
+# opencv-python>=4.5.0
+# pytesseract>=0.3.8
+
+# For machine learning models
+# torch>=1.11.0
+# torchvision>=0.12.0
+# transformers>=4.18.0
+
+# For web scraping or API integration
+# requests>=2.27.0
+# aiohttp>=3.8.0
+
+# Note: The current implementation is designed to work without these dependencies
+# using mock implementations for demonstration purposes. Install the optional
+# dependencies for production use with real computer vision capabilities.

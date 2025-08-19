@@ -1,0 +1,14 @@
+# Core dependencies
+anthropic>=0.18.0
+Pillow>=9.0.0
+PyMuPDF>=1.21.0
+httpx>=0.24.0
+
+# Optional dependencies for testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional dependencies for development
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0

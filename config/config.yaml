@@ -1,0 +1,26 @@
+# Anthropic Cookbook Configuration
+
+api_keys:
+  anthropic: "YOUR_ANTHROPIC_API_KEY"
+  openai: "YOUR_OPENAI_API_KEY"  # For comparisons
+  pinecone: "YOUR_PINECONE_API_KEY"
+  deepgram: "YOUR_DEEPGRAM_API_KEY"
+  wolfram: "YOUR_WOLFRAM_API_KEY"
+  voyage: "YOUR_VOYAGE_API_KEY"
+
+database:
+  mongodb_uri: "mongodb://localhost:27017/"
+  pinecone_environment: "us-west1-gcp"
+
+settings:
+  max_tokens: 4096
+  temperature: 0.7
+  log_level: "INFO"
+  cache_enabled: true
+  batch_size: 10
+
+paths:
+  data: "./data"
+  models: "./models"
+  outputs: "./outputs"
+  logs: "./logs"

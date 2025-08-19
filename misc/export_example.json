@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1f70d92f8a4b",
+    "title": "Quantum Computing: Theory and Applications",
+    "authors": [
+      {
+        "first_name": "David",
+        "last_name": "Kim",
+        "middle_name": "",
+        "suffix": "",
+        "orcid": null
+      },
+      {
+        "first_name": "Anna",
+        "last_name": "Schmidt",
+        "middle_name": "",
+        "suffix": "",
+        "orcid": null
+      }
+    ],
+    "year": 2022,
+    "source_type": "SourceType.BOOK",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "publisher": "Academic Press",
+    "location": "",
+    "edition": "",
+    "url": "",
+    "doi": "",
+    "isbn": "",
+    "issn": "",
+    "pmid": "",
+    "arxiv_id": "",
+    "abstract": "",
+    "keywords": [
+      "quantum computing",
+      "quantum algorithms",
+      "physics"
+    ],
+    "language": "en",
+    "notes": "",
+    "tags": [
+      "book",
+      "quantum",
+      "physics"
+    ],
+    "created_date": "2025-08-19T06:26:56.965886",
+    "modified_date": "2025-08-19T06:26:56.974842",
+    "times_cited": 0
+  },
+  {
+    "id": "35068eb6c95d",
+    "title": "The Future of Scientific Publishing",
+    "authors": [
+      {
+        "first_name": "Robert",
+        "last_name": "Johnson",
+        "middle_name": "",
+        "suffix": "Jr.",
+        "orcid": null
+      }
+    ],
+    "year": 2022,
+    "source_type": "SourceType.BOOK",
+    "journal": "",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "publisher": "MIT Press",
+    "location": "Cambridge, MA",
+    "edition": "",
+    "url": "",
+    "doi": "",
+    "isbn": "978-0262047326",
+    "issn": "",
+    "pmid": "",
+    "arxiv_id": "",
+    "abstract": "An exploration of how digital transformation is reshaping academic publishing.",
+    "keywords": [
+      "publishing",
+      "digital transformation",
+      "academia"
+    ],
+    "language": "en",
+    "notes": "",
+    "tags": [
+      "publishing",
+      "book",
+      "academia"
+    ],
+    "created_date": "2025-08-19T06:26:56.964418",
+    "modified_date": "2025-08-19T06:26:56.974951",
+    "times_cited": 0
+  }
+]
